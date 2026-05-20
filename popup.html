@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google AI Overview Auto-Expander</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="card">
+    <div class="toggle-row">
+      <span class="label">Auto-Expand AI Overviews</span>
+      <label class="switch" for="toggle-switch">
+        <input type="checkbox" id="toggle-switch" aria-label="Toggle auto-expand">
+        <span class="slider"></span>
+      </label>
+    </div>
+    <div class="status-row">
+      <span class="status-dot" id="status-dot"></span>
+      <span class="status-text" id="status-text">Checking status...</span>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
