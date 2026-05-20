@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Google AI Overview Auto-Expander & Blocker",
+  "name": "Google AI Overview Blocker & Auto-Expander",
   "version": "1.0.0",
-  "description": "Automatically expands or completely blocks/hides the Google Search AI Overview (SGE) in search results.",
+  "description": "Completely blocks/hides or automatically expands Google Search AI Overviews (SGE) in search results.",
   "icons": {
     "16": "icons/icon-16.png",
     "48": "icons/icon-48.png",
