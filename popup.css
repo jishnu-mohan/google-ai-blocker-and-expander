@@ -1,4 +1,3 @@
-/* Reset and Base Styles */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -14,7 +13,6 @@ body {
   overflow: hidden;
 }
 
-/* Support system dark mode */
 @media (prefers-color-scheme: dark) {
   body {
     background-color: #1c1c1e;
@@ -46,7 +44,6 @@ body {
   letter-spacing: -0.1px;
 }
 
-/* iOS-style Toggle Switch */
 .switch {
   position: relative;
   display: inline-block;
@@ -89,7 +86,7 @@ body {
 }
 
 input:checked + .slider {
-  background-color: #34c759; /* iOS green */
+  background-color: #34c759;
 }
 
 input:focus-visible + .slider {

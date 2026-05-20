@@ -3,7 +3,6 @@ document.addEventListener('DOMContentLoaded', async () => {
   const hideSwitch = document.getElementById('hide-switch');
   const expandRow = document.getElementById('expand-row');
 
-  // Load saved state (default enabled=true, hideAio=false)
   try {
     const result = await chrome.storage.local.get({ enabled: true, hideAio: false });
     toggleSwitch.checked = result.enabled;
@@ -13,7 +12,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     console.error('Error loading settings:', error);
   }
 
-  // Handle changes to the auto-expand toggle switch
   toggleSwitch.addEventListener('change', async () => {
     const isEnabled = toggleSwitch.checked;
     try {
@@ -26,7 +24,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
   });
 
-  // Handle changes to the disable toggle switch
   hideSwitch.addEventListener('change', async () => {
     const isHidden = hideSwitch.checked;
     try {
@@ -39,7 +36,6 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
   });
 
-  // Update popup UI states
   function updateUI(isEnabled, isHidden) {
     if (isHidden) {
       expandRow.classList.add('disabled');
