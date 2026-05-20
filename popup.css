@@ -32,6 +32,12 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  transition: opacity 0.2s ease;
+}
+
+.toggle-row.disabled {
+  opacity: 0.4;
+  pointer-events: none;
 }
 
 .label {
@@ -93,38 +99,4 @@ input:focus-visible + .slider {
 
 input:checked + .slider:before {
   transform: translateX(18px);
-}
-
-/* Status Indicator */
-.status-row {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.status-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background-color: #8e8e93;
-  transition: background-color 0.2s ease;
-}
-
-.status-dot.active {
-  background-color: #34c759;
-}
-
-.status-dot.inactive {
-  background-color: #ff3b30;
-}
-
-.status-text {
-  font-size: 10px;
-  color: #8e8e93;
-}
-
-@media (prefers-color-scheme: dark) {
-  .status-text {
-    color: #aeaeb2;
-  }
 }

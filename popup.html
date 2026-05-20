@@ -8,16 +8,19 @@
 </head>
 <body>
   <div class="card">
-    <div class="toggle-row">
+    <div class="toggle-row" id="expand-row">
       <span class="label">Auto-Expand AI Overviews</span>
       <label class="switch" for="toggle-switch">
         <input type="checkbox" id="toggle-switch" aria-label="Toggle auto-expand">
         <span class="slider"></span>
       </label>
     </div>
-    <div class="status-row">
-      <span class="status-dot" id="status-dot"></span>
-      <span class="status-text" id="status-text">Checking status...</span>
+    <div class="toggle-row" id="hide-row">
+      <span class="label">Disable AI Overviews</span>
+      <label class="switch" for="hide-switch">
+        <input type="checkbox" id="hide-switch" aria-label="Disable AI Overviews">
+        <span class="slider"></span>
+      </label>
     </div>
   </div>
   <script src="popup.js"></script>

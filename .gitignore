@@ -1,0 +1,8 @@
+# Chrome Web Store listing metadata (ignored, kept locally)
+CHROMEWEBSTORE.md
+
+# Extension zip packages
+*.zip
+
+# macOS metadata
+.DS_Store

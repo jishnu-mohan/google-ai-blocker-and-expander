@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#a855f7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#grad)"/>
+  
+  <!-- Top: AI Sparkle (Gemini Icon - Enlarged by a bit) -->
+  <path d="M 64 6 Q 64 31 39 31 Q 64 31 64 56 Q 64 31 89 31 Q 64 31 64 6 Z" fill="white"/>
+  
+  <!-- Bottom-Left: Downward Chevrons (Auto-Expand) -->
+  <path d="M 18 74 L 35 91 L 52 74" stroke="white" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.95"/>
+  <path d="M 18 88 L 35 105 L 52 88" stroke="white" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.95"/>
+  
+  <!-- Bottom-Right: Universal Block Sign (Disable/Hide AI) -->
+  <circle cx="93" cy="82" r="16" stroke="white" stroke-width="6" fill="none" opacity="0.95"/>
+  <line x1="81.7" y1="70.7" x2="104.3" y2="93.3" stroke="white" stroke-width="6" stroke-linecap="round" opacity="0.95"/>
+</svg>

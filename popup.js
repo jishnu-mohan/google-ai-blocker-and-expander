@@ -1,41 +1,52 @@
 document.addEventListener('DOMContentLoaded', async () => {
   const toggleSwitch = document.getElementById('toggle-switch');
-  const statusDot = document.getElementById('status-dot');
-  const statusText = document.getElementById('status-text');
+  const hideSwitch = document.getElementById('hide-switch');
+  const expandRow = document.getElementById('expand-row');
 
-  // Load saved state (default to true/enabled if not set)
+  // Load saved state (default enabled=true, hideAio=false)
   try {
-    const result = await chrome.storage.local.get({ enabled: true });
-    const isEnabled = result.enabled;
-    toggleSwitch.checked = isEnabled;
-    updateUI(isEnabled);
+    const result = await chrome.storage.local.get({ enabled: true, hideAio: false });
+    toggleSwitch.checked = result.enabled;
+    hideSwitch.checked = result.hideAio;
+    updateUI(result.enabled, result.hideAio);
   } catch (error) {
     console.error('Error loading settings:', error);
-    statusText.textContent = 'Error loading status';
   }
 
-  // Handle changes to the toggle switch
+  // Handle changes to the auto-expand toggle switch
   toggleSwitch.addEventListener('change', async () => {
     const isEnabled = toggleSwitch.checked;
     try {
       await chrome.storage.local.set({ enabled: isEnabled });
-      updateUI(isEnabled);
+      updateUI(isEnabled, hideSwitch.checked);
     } catch (error) {
       console.error('Error saving settings:', error);
-      // Revert checkbox state on error
       toggleSwitch.checked = !isEnabled;
-      updateUI(!isEnabled);
+      updateUI(!isEnabled, hideSwitch.checked);
     }
   });
 
-  // Update popup UI text and colors
-  function updateUI(isEnabled) {
-    if (isEnabled) {
-      statusDot.className = 'status-dot active';
-      statusText.textContent = 'Auto-expand is active';
+  // Handle changes to the disable toggle switch
+  hideSwitch.addEventListener('change', async () => {
+    const isHidden = hideSwitch.checked;
+    try {
+      await chrome.storage.local.set({ hideAio: isHidden });
+      updateUI(toggleSwitch.checked, isHidden);
+    } catch (error) {
+      console.error('Error saving settings:', error);
+      hideSwitch.checked = !isHidden;
+      updateUI(toggleSwitch.checked, !isHidden);
+    }
+  });
+
+  // Update popup UI states
+  function updateUI(isEnabled, isHidden) {
+    if (isHidden) {
+      expandRow.classList.add('disabled');
+      toggleSwitch.disabled = true;
     } else {
-      statusDot.className = 'status-dot inactive';
-      statusText.textContent = 'Auto-expand is paused';
+      expandRow.classList.remove('disabled');
+      toggleSwitch.disabled = false;
     }
   }
 });
