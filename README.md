@@ -36,7 +36,7 @@ To load and run this extension locally:
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/yourusername/google-aio-expander.git
+   git clone https://github.com/jishnu-mohan/google-ai-blocker-and-expander.git
    ```
 2. Open Google Chrome and go to `chrome://extensions/`.
 3. Enable **Developer mode** (toggle in the top-right corner).
