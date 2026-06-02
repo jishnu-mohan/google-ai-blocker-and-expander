@@ -1,10 +1,10 @@
-# Google AI Overview Blocker & Auto-Expander
+# AI Overview Blocker for Google – Hide AI & Sponsored Ads
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Manifest Version: 3](https://img.shields.io/badge/Manifest-V3-orange.svg)](https://developer.chrome.com/docs/extensions/mv3/intro/)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Blocker_%26_Expander-green.svg)](#)
 
-A lightweight, zero-flash Chrome extension designed to take complete control of Google's SGE (Search Generative Experience) AI Overviews. Toggle between **completely blocking/hiding SGE** to keep your search page clean, or **automatically expanding** it to save you from clicking "Show more."
+A lightweight, zero-flash Chrome extension to **block, hide, or auto-expand Google AI Overviews** (formerly SGE) — and optionally hide Sponsored results. Keep your Google Search page clean and jump-free, or auto-expand the AI Overview so you never click "Show more" again.
 
 *Perfect for developers, researchers, and power users who want a fast, clean, and customizable search layout.*
 
@@ -14,8 +14,9 @@ A lightweight, zero-flash Chrome extension designed to take complete control of 
 
 * **🚫 Block AI Overviews**: Instantly hides Google SGE results, recovering page space and eliminating layout shifts (page jumps) as content dynamically streams in.
 * **⚡ Auto-Expand**: Finds SGE sections and clicks the "Show more" button automatically in the background as soon as it renders.
+* **💸 Hide Sponsored Results**: Optional toggle that removes Google's labeled "Sponsored" text-ad blocks above and below organic results.
 * **🛡️ Zero-Flash Rendering**: Injects custom visibility states synchronously at `document_start` before page compilation, ensuring elements never flicker or flash on screen.
-* **🔋 High Performance & Low CPU Footprint**: Disconnects observation from the root document and focuses dynamically on `#center_col` once parsed, reducing `MutationObserver` overhead by over 95%.
+* **🔋 High Performance & Low CPU Footprint**: Disconnects observation from the root document and focuses dynamically on `#center_col` once parsed, reducing `MutationObserver` overhead by over 95%. Periodic checks back off automatically once the SGE has been expanded.
 * **🎨 System-Adaptive Dark Mode**: Sleek iOS-style toggles in a minimal settings card that follows your system's light/dark appearance.
 * **🔒 Privacy-First**: Runs entirely locally. No search queries are tracked, stored, or sent to external servers.
 
@@ -48,8 +49,9 @@ To load and run this extension locally:
 ## ⚙️ Configuration
 
 Click the extension icon in your Chrome toolbar to toggle settings:
-* **Disable AI Overviews**: Hides all SGE cards completely from search results.
 * **Auto-Expand AI Overviews**: Automatically expands collapsed SGE summaries. (This option is automatically disabled if you choose to hide AI overviews entirely.)
+* **Disable AI Overviews**: Hides all SGE cards completely from search results.
+* **Disable Sponsored Results**: Hides Google's labeled "Sponsored" text-ad blocks (top + bottom of the results column). Independent of the AI Overview toggles — can be used on its own.
 
 ---
 
