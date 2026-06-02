@@ -10,19 +10,19 @@ A lightweight, zero-flash Chrome extension to **block, hide, or auto-expand Goog
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
-* **🚫 Block AI Overviews**: Instantly hides Google SGE results, recovering page space and eliminating layout shifts (page jumps) as content dynamically streams in.
-* **⚡ Auto-Expand**: Finds SGE sections and clicks the "Show more" button automatically in the background as soon as it renders.
-* **💸 Hide Sponsored Results**: Optional toggle that removes Google's labeled "Sponsored" text-ad blocks above and below organic results.
-* **🛡️ Zero-Flash Rendering**: Injects custom visibility states synchronously at `document_start` before page compilation, ensuring elements never flicker or flash on screen.
-* **🔋 High Performance & Low CPU Footprint**: Disconnects observation from the root document and focuses dynamically on `#center_col` once parsed, reducing `MutationObserver` overhead by over 95%. Periodic checks back off automatically once the SGE has been expanded.
-* **🎨 System-Adaptive Dark Mode**: Sleek iOS-style toggles in a minimal settings card that follows your system's light/dark appearance.
-* **🔒 Privacy-First**: Runs entirely locally. No search queries are tracked, stored, or sent to external servers.
+* **Block AI Overviews**: Instantly hides Google SGE results, recovering page space and eliminating layout shifts (page jumps) as content dynamically streams in.
+* **Auto-Expand**: Finds SGE sections and clicks the "Show more" button automatically in the background as soon as it renders.
+* **Hide Sponsored Results**: Optional toggle that removes Google's labeled "Sponsored" text-ad blocks above and below organic results.
+* **Zero-Flash Rendering**: Injects custom visibility states synchronously at `document_start` before page compilation, ensuring elements never flicker or flash on screen.
+* **High Performance & Low CPU Footprint**: Disconnects observation from the root document and focuses dynamically on `#center_col` once parsed, reducing `MutationObserver` overhead by over 95%. Periodic checks back off automatically once the SGE has been expanded.
+* **System-Adaptive Dark Mode**: Sleek iOS-style toggles in a minimal settings card that follows your system's light/dark appearance.
+* **Privacy-First**: Runs entirely locally. No search queries are tracked, stored, or sent to external servers.
 
 ---
 
-## 🛠️ Technical Details
+## Technical Details
 
 This extension is built from the ground up for speed and correctness:
 
@@ -31,7 +31,7 @@ This extension is built from the ground up for speed and correctness:
 
 ---
 
-## 📥 Installation (Local Developer Build)
+## Installation (Local Developer Build)
 
 To load and run this extension locally:
 
@@ -46,7 +46,7 @@ To load and run this extension locally:
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 Click the extension icon in your Chrome toolbar to toggle settings:
 * **Auto-Expand AI Overviews**: Automatically expands collapsed SGE summaries. (This option is automatically disabled if you choose to hide AI overviews entirely.)
@@ -55,6 +55,6 @@ Click the extension icon in your Chrome toolbar to toggle settings:
 
 ---
 
-## 📝 License
+## License
 
 This project is licensed under the terms of the MIT License. See [LICENSE](LICENSE) for details.
